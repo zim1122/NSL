@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khairul's Basic Math — 7th Super Edition (Offline Digital Book)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-left">
+      <button type="button" id="sidebarToggleBtn" class="icon-btn mobile-only" aria-label="Toggle sidebar">&#9776;</button>
+      <a href="#home" class="brand-link" data-nav="home">
+        <span class="brand-badge">Khairul's Math</span>
+        <span class="brand-subtitle">7th Super Edition</span>
+      </a>
+    </div>
+
+    <div class="header-search-wrap">
+      <div class="search-input-box">
+        <span class="search-icon" aria-hidden="true">&#128269;</span>
+        <input type="text" id="globalSearchInput" placeholder="Search book, MCQs, tricks, visuals… (/ or Ctrl+K)" autocomplete="off" />
+        <button type="button" id="clearSearchBtn" class="clear-search-btn hidden" aria-label="Clear search">&times;</button>
+      </div>
+      <div id="searchDropdown" class="search-dropdown hidden">
+        <div class="search-filter-bar">
+          <button type="button" class="sf-pill active" data-sf="all">All</button>
+          <button type="button" class="sf-pill" data-sf="book">Book</button>
+          <button type="button" class="sf-pill" data-sf="mcq">MCQs</button>
+          <button type="button" class="sf-pill" data-sf="trick">Tricks</button>
+          <button type="button" class="sf-pill" data-sf="visual">Visuals</button>
+          <button type="button" class="sf-pill" data-sf="pyq">PYQs</button>
+          <span id="searchResultCount" class="sf-count"></span>
+        </div>
+        <div id="searchResultsList" class="search-results-list"></div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <button type="button" id="toggleSuppBtn" class="pill-btn active">Extra Notes: <span id="suppStateLabel">ON</span></button>
+      <button type="button" id="toggleTricksBtn" class="pill-btn active">Tricks: <span id="tricksStateLabel">ON</span></button>
+      <button type="button" id="themeBtn" class="icon-btn" aria-label="Toggle theme">
+        <span id="themeIconMoon">&#9790;</span>
+        <span id="themeIconSun" class="hidden">&#9728;</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-filter-box">
+        <input type="text" id="tocFilter" placeholder="Filter chapters, topics, subtopics…" autocomplete="off" />
+      </div>
+      <nav class="sidebar-quick-links">
+        <a href="#home" class="nav-home-link active" data-nav="home">Book Overview &amp; All Chapters</a>
+        <a href="#full-index" class="nav-home-link" data-nav="full-index">Full 47-Chapter Book Index</a>
+        <a href="#coverage" class="nav-home-link" data-nav="coverage">PDF Coverage &amp; Scan Report</a>
+      </nav>
+      <div id="tree" class="tree"></div>
+    </aside>
+    <div id="backdrop" class="sidebar-backdrop hidden"></div>
+
+    <main id="main" class="main-content">
+      <div id="view" class="view reading-container"></div>
+    </main>
+  </div>
+
+  <button type="button" id="toTop" class="to-top hidden" aria-label="Back to top">&uarr;</button>
+
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true">
+    <div class="lb-content">
+      <button type="button" id="lbClose" class="lb-close-btn" aria-label="Close">&times;</button>
+      <div id="lbBody" class="lb-body"></div>
+      <div id="lbCaption" class="lb-caption"></div>
+    </div>
+  </div>
+
+  <script src="data/manifest.js"></script>
+  <script src="data/coverage.js"></script>
+  <script src="data/analysis.js"></script>
+  <script src="data/pyq-2018-2026.js"></script>
+  <script src="data/tricks.js"></script>
+  <script src="data/visuals.js"></script>
+  <script src="data/search-index.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
